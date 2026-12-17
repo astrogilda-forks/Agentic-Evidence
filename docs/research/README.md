@@ -13,3 +13,4 @@ Each one states the question, method, sources, findings, and limitations, and li
 - [Mapping OWASP Agent Control Standard (ACS) decisions to Agentic Evidence records](acs-mapping.md) (#15)
 - [Attempt, arrival and action at a boundary: one worked example from an agent study](attempt-arrival-and-action-at-a-boundary.md) (#24)
 - [Who actually replied? Identity and request linkage in agent handoffs](agent-handoff-reply-identity.md) (#64, #26)
+- [Verifier verdicts and the claim statuses proposed in #6](verifier-verdicts-and-claim-statuses.md) (#4, #6)

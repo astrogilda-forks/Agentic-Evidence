@@ -82,6 +82,7 @@ All architecture decisions in [DECISIONS.md](DECISIONS.md) are currently **Propo
 - Influence evidence classes for `caused_by`, `data.flow`, and S2.
 - Mapping of OWASP Agent Control Standard (ACS) decisions to evidence records.
 - Attempt, arrival and action at a boundary, one worked example from an agent study.
+- Verifier verdicts and the claim statuses of ADR-0015, compared by definition.
 
 Research write-ups inform schema and scenario decisions. They are not decisions or implemented capabilities.
 
